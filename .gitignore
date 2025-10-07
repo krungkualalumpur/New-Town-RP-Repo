@@ -1,0 +1,25 @@
+# Project place file
+/A-roleplay-game.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+/Packages
+#src/Client/Rain.lua
+/Analytics
+/Scripts/Passwords.py
+/Scripts/GeneratedFilesTest
+/Analytics/output/kpi/users.json
+/Analytics/output/kpi/sessions.json
+/Analytics/output/events.json
+/src/Server/Credentials.luau
+/src/Client/Rain.lua
+/sourcemap.json
+/Scripts/AnalyticsScript/Credentials.py
+
+/*.cache
+
+#Other lock files
+/*.lock
+
